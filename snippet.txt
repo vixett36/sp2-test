@@ -1,0 +1,24 @@
+<model-viewer src="SP2 new.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1" camera-orbit="-91.14deg 44.34deg 0.4354m" field-of-view="30deg" auto-rotate>
+    <button class="Hotspot" slot="hotspot-4" data-position="-0.21241516841316288m 0.00006993661319440805m 0.09695762148081831m" data-normal="0m -0.9999595070988153m 0.008999120106685942m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Extension</div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="-0.2724326745170277m 0.012987271979191101m 0.11102367234000195m" data-normal="-0.9777884562634294m 0.2095942146099933m 4.653926457764819e-17m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Base</div>
+    </button><button class="Hotspot" slot="hotspot-7" data-position="-0.2720000000000001m 0.008747894385086647m -0.016479754255697657m" data-normal="-1m 0m 0m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Button</div>
+    </button><button class="Hotspot" slot="hotspot-8" data-position="-0.2687479463085415m 0.025737827606020808m -0.050675814081943216m" data-normal="-0.3696429637385737m 0.4051422164901815m -0.8361960677831407m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Ball</div>
+    </button><button class="Hotspot" slot="hotspot-9" data-position="-0.24959879145916006m 0.02800425452319m -0.024067434413456528m" data-normal="-0.05243956003365796m 0.9986237127379562m 0.0008791478466605745m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Lid</div>
+    </button><button class="Hotspot" slot="hotspot-10" data-position="-0.19930000305175782m 0.003963467344390624m 0.032915082819762305m" data-normal="1m 0m 0m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Charging port</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
